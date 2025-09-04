@@ -1,0 +1,8 @@
+streamlit==1.36.0
+pandas
+numpy
+scikit-learn
+plotly
+folium==0.15.1
+streamlit-folium==0.20.0
+statsmodels

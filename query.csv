@@ -1,0 +1,98 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2025-09-01T05:01:47.495Z,34.7173,70.6797,10,4.6,mb,92,96,1.29,0.69,us,us7000qsya,2025-09-01T13:01:42.040Z,"38 km NNE of Jalālābād, Afghanistan",earthquake,7.53,1.862,0.063,75,reviewed,us,us
+2025-09-01T02:59:51.485Z,34.3508,70.8207,10,4.3,mb,40,217,1.403,0.91,us,us7000qsxz,2025-09-01T04:12:41.040Z,"12 km NNW of Bāsawul, Afghanistan",earthquake,8.7,1.982,0.091,34,reviewed,us,us
+2025-09-01T02:43:45.408Z,34.6098,70.7717,10,4.7,mb,60,91,1.354,0.8,us,us7000qsxx,2025-09-01T03:00:30.040Z,"35 km NE of Jalālābād, Afghanistan",earthquake,6.86,1.843,0.056,95,reviewed,us,us
+2025-08-31T23:46:27.898Z,34.5884,70.6929,8.28,5.2,mb,57,80,1.288,0.75,us,us7000qsx4,2025-09-01T00:05:35.040Z,"28 km NE of Jalālābād, Afghanistan",earthquake,9.23,4.255,0.044,169,reviewed,us,us
+2025-08-31T21:33:19.961Z,34.7018,70.7315,10,5.2,mb,79,46,1.33,0.58,us,us7000qswe,2025-09-01T03:02:17.241Z,"Hindu Kush region, Afghanistan",earthquake,8.75,1.775,0.036,251,reviewed,us,us
+2025-08-31T19:38:04.630Z,34.3376,70.8817,10,4.5,mb,44,216,1.455,0.7,us,us7000qsvq,2025-09-01T03:00:07.201Z,"10 km N of Bāsawul, Afghanistan",earthquake,6.06,1.945,0.084,41,reviewed,us,us
+2025-08-31T19:17:34.194Z,34.5191,70.7342,8,6,mww,107,54,1.321,0.88,us,us7000qsvj,2025-09-01T16:14:26.221Z,"27 km ENE of Jalālābād, Afghanistan",earthquake,6.49,1.822,0.057,30,reviewed,us,us
+2025-08-31T16:13:53.124Z,27.2889,126.5233,164.749,4.6,mb,45,68,1.624,0.84,us,us7000qsu4,2025-08-31T17:15:29.040Z,"142 km WNW of Ie, Japan",earthquake,8.52,8.152,0.044,158,reviewed,us,us
+2025-08-31T07:49:53.292Z,7.2815,123.4823,10,4.9,mb,54,65,2.091,0.59,us,us7000qsr1,2025-08-31T08:27:05.355Z,"19 km SSE of Malim, Philippines",earthquake,7.04,1.773,0.066,71,reviewed,us,us
+2025-08-30T17:05:31.175Z,15.426,96.3212,10,4.7,mww,125,82,1.44,0.64,us,us7000qskp,2025-09-01T15:32:04.057Z,"117 km SE of Pyapon, Burma (Myanmar)",earthquake,5.35,1.299,0.093,11,reviewed,us,us
+2025-08-29T18:42:08.946Z,3.7283,128.5288,58.669,4.6,mb,91,48,3.158,0.88,us,us7000qryx,2025-08-30T13:55:40.040Z,"228 km NNE of Tobelo, Indonesia",earthquake,6.38,7.101,0.061,81,reviewed,us,us
+2025-08-29T03:18:46.456Z,43.4237,131.4356,541.434,4,mb,51,73,0.873,0.71,us,us7000qrt5,2025-08-29T21:33:38.040Z,"25 km N of Barabash, Russia",earthquake,13.14,9.667,0.08,42,reviewed,us,us
+2025-08-29T00:44:19.266Z,10.0206,125.7714,99.572,4.7,mb,55,70,2.938,0.74,us,us7000qrse,2025-08-29T01:12:18.040Z,"15 km NE of Cagdianao, Philippines",earthquake,9.54,6.253,0.057,96,reviewed,us,us
+2025-08-28T03:12:50.565Z,26.6688,127.7041,44.811,4.8,mww,48,66,0.535,1.03,us,us7000qrhb,2025-08-29T11:22:32.757Z,"11 km WSW of Ie, Japan",earthquake,7.98,7.206,0.086,13,reviewed,us,us
+2025-08-28T02:22:53.103Z,49.6759,92.4483,10,5.3,mb,68,83,5.499,0.75,us,us7000qrh7,2025-08-30T01:36:44.021Z,"43 km SE of Ulaangom, Mongolia",earthquake,4.71,1.869,0.051,129,reviewed,us,us
+2025-08-27T13:27:10.455Z,36.4432,71.2715,128.261,5.1,mww,134,35,2.102,1.28,us,us7000qrab,2025-08-31T19:38:51.991Z,"35 km SW of Ashkāsham, Afghanistan",earthquake,5.91,6.068,0.093,11,reviewed,us,us
+2025-08-27T13:10:59.987Z,24.8266,121.913,116.04,5.3,mww,98,22,0.405,0.74,us,us7000qra8,2025-08-30T11:58:31.028Z,"17 km ENE of Yilan, Taiwan",earthquake,5.68,4.03,0.056,31,reviewed,us,us
+2025-08-27T12:50:01.460Z,32.0609,131.8678,50.593,4.4,mb,29,125,1.325,1.03,us,us7000qra5,2025-08-28T05:36:01.040Z,"35 km SE of Tsunō, Japan",earthquake,5.81,8.481,0.112,23,reviewed,us,us
+2025-08-27T00:32:35.708Z,32.9712,88.2591,10,4.3,mb,21,144,4.078,0.73,us,us7000qr7x,2025-08-27T03:20:17.040Z,"western Xizang",earthquake,15.69,1.947,0.111,23,reviewed,us,us
+2025-08-26T22:20:46.831Z,37.4298,134.9165,364.484,4,mb,41,54,2.679,0.78,us,us7000qr76,2025-08-27T02:18:34.040Z,"173 km NW of Mikuni, Japan",earthquake,7.67,7.248,0.09,33,reviewed,us,us
+2025-08-26T20:16:09.576Z,32.8883,88.446,10,5,mb,95,69,12.453,0.79,us,us7000qr6d,2025-08-26T20:40:15.040Z,"western Xizang",earthquake,9.12,1.802,0.054,109,reviewed,us,us
+2025-08-26T19:45:47.575Z,8.633,126.3007,79.718,4.7,mb,110,41,1.71,0.78,us,us7000qr66,2025-08-26T20:20:36.040Z,"12 km NNE of Gamut, Philippines",earthquake,7.75,4.681,0.048,134,reviewed,us,us
+2025-08-26T10:56:34.006Z,23.9457,121.4884,22.558,4.4,mb,22,83,0.247,1.11,us,us7000qqzv,2025-09-01T11:23:10.040Z,"12 km WSW of Hualien City, Taiwan",earthquake,2.16,5.992,0.19,8,reviewed,us,us
+2025-08-26T10:31:20.403Z,39.5071,72.0451,10,4.5,mb,47,122,0.192,1.28,us,us7000qqzt,2025-08-27T10:27:30.040Z,"14 km WSW of Daroot-Korgon, Kyrgyzstan",earthquake,3.98,1.88,0.096,32,reviewed,us,us
+2025-08-26T02:03:58.184Z,30.2245,84.3846,10,4.6,mb,43,138,5.873,0.72,us,us7000qqxx,2025-08-26T03:24:01.040Z,"128 km NW of Saga, China",earthquake,9.58,1.854,0.076,51,reviewed,us,us
+2025-08-26T00:03:58.155Z,33.9045,87.686,10,5.1,mb,60,81,5.111,0.77,us,us7000qqxi,2025-08-26T02:56:37.040Z,"western Xizang",earthquake,7.61,1.818,0.052,119,reviewed,us,us
+2025-08-25T19:18:23.650Z,5.3375,127.0327,120.62,4.8,mb,76,93,1.66,0.78,us,us7000qqw6,2025-08-25T19:34:00.040Z,"147 km SE of Pondaguitan, Philippines",earthquake,6.95,6.815,0.071,61,reviewed,us,us
+2025-08-25T17:59:52.242Z,39.8113,72.7967,15.939,4.4,mb,42,81,1.516,0.67,us,us7000qqvt,2025-08-26T12:22:16.722Z,"52 km ENE of Kyzyl-Eshme, Kyrgyzstan",earthquake,5.58,4.697,0.095,32,reviewed,us,us
+2025-08-25T00:09:41.794Z,36.2953,71.4705,108.231,4.4,mb,65,76,2.17,0.5,us,us6000r3jj,2025-08-25T03:26:28.040Z,"43 km S of Ashkāsham, Afghanistan",earthquake,6.91,6.932,0.084,41,reviewed,us,us
+2025-08-22T07:08:20.795Z,7.4868,126.5292,145.153,4.8,mb,52,55,1.03,0.57,us,us6000r2zq,2025-08-22T07:25:04.301Z,"5 km NNW of San Luis, Philippines",earthquake,9.34,6.754,0.072,59,reviewed,us,us
+2025-08-22T06:06:13.945Z,23.1341,120.3973,10,5.2,mb,53,57,0.27,0.7,us,us6000r2zd,2025-08-22T11:01:12.599Z,"6 km W of Yujing, Taiwan",earthquake,6.06,1.862,0.044,166,reviewed,us,us
+2025-08-22T04:56:14.295Z,23.3863,94.1816,10,5.3,mb,83,54,2.274,1.04,us,us6000r2z6,2025-08-22T05:15:01.040Z,"36 km SW of Mawlaik, Burma (Myanmar)",earthquake,8.9,1.847,0.043,179,reviewed,us,us
+2025-08-21T18:51:23.642Z,28.0417,139.4053,509.768,4.3,mb,72,63,2.641,0.97,us,us6000r2tq,2025-08-21T19:52:34.040Z,"Bonin Islands, Japan region",earthquake,5.68,8.565,0.04,178,reviewed,us,us
+2025-08-21T08:37:46.820Z,23.2603,120.5541,16.779,4.6,mwr,84,37,0.08,0.72,us,us6000r2rb,2025-08-22T07:34:20.124Z,"17 km NNE of Yujing, Taiwan",earthquake,4.25,4.022,0.073,18,reviewed,us,us
+2025-08-21T02:58:07.085Z,16.1721,96.5348,10,4.6,mb,55,66,3.058,0.91,us,us6000r2pe,2025-08-22T05:47:03.869Z,"65 km S of Thongwa, Burma (Myanmar)",earthquake,7.79,1.91,0.09,37,reviewed,us,us
+2025-08-21T01:44:00.146Z,34.469,139.3952,10,4.7,mww,48,109,1.394,0.85,us,us6000r2p9,2025-08-21T02:27:25.040Z,"47 km ESE of Shimoda, Japan",earthquake,6.18,1.881,0.11,8,reviewed,us,us
+2025-08-20T15:35:35.422Z,11.8485,125.9047,10,4.9,mb,65,105,4.759,0.87,us,us6000r2c6,2025-08-21T01:11:14.040Z,"49 km E of Sulat, Philippines",earthquake,11.41,1.868,0.07,64,reviewed,us,us
+2025-08-20T02:48:26.129Z,33.1941,76.0704,65.875,4.1,mb,24,230,5.307,1.11,us,us6000r287,2025-08-20T03:09:16.040Z,"31 km ESE of Kishtwār, India",earthquake,14.61,9.158,0.175,10,reviewed,us,us
+2025-08-20T01:53:31.231Z,36.461,71.1191,157.614,4,mb,23,168,2.145,1.3,us,us6000r282,2025-08-20T02:23:20.040Z,"44 km SW of Ashkāsham, Afghanistan",earthquake,5.07,17.761,0.232,5,reviewed,us,us
+2025-08-19T16:43:17.602Z,13.9476,120.8186,86.802,4.8,mb,116,99,8.826,0.87,us,us6000r22d,2025-08-22T18:09:33.231Z,"1 km NNE of Calaca, Philippines",earthquake,9.36,7.367,0.044,155,reviewed,us,us
+2025-08-19T05:19:51.589Z,36.4803,70.8478,202.441,5.1,mb,80,55,2.246,0.98,us,us6000r1zv,2025-08-19T05:39:28.040Z,"42 km S of Jurm, Afghanistan",earthquake,6.78,6.608,0.033,294,reviewed,us,us
+2025-08-19T01:26:07.106Z,23.9695,121.759,23.204,4.7,mb,50,62,0.253,0.87,us,us6000r1z8,2025-08-19T01:41:57.040Z,"15 km E of Hualien City, Taiwan",earthquake,3.25,5.742,0.058,91,reviewed,us,us
+2025-08-18T19:55:47.293Z,24.1225,121.8548,29.751,4.2,mwr,41,57,0.243,0.69,us,us6000r1xn,2025-08-18T21:03:25.040Z,"30 km ENE of Hualien City, Taiwan",earthquake,3.64,5.05,0.066,22,reviewed,us,us
+2025-08-18T18:41:18.490Z,37.1957,69.5801,10,4.6,mb,54,55,1.496,0.85,us,us6000r1x4,2025-08-19T03:41:48.692Z,"15 km NE of Ārt Khwājah, Afghanistan",earthquake,5.3,1.888,0.077,51,reviewed,us,us
+2025-08-18T15:58:32.671Z,32.3592,76.742,10,4.2,mb,43,173,6.277,1.23,us,us6000r1wg,2025-08-19T15:39:05.883Z,"32 km NNE of Pālampur, India",earthquake,11.24,1.936,0.112,22,reviewed,us,us
+2025-08-17T23:33:27.739Z,34.1194,137.7663,10,4.8,mb,56,65,1.369,0.62,us,us6000r1se,2025-08-18T03:13:17.506Z,"64 km S of Hamamatsu, Japan",earthquake,4.84,1.841,0.057,95,reviewed,us,us
+2025-08-17T18:19:40.047Z,14.3125,120.5827,166.864,4.5,mb,42,89,8.472,0.93,us,us6000r1rb,2025-08-19T22:55:01.091Z,"14 km W of Ternate, Philippines",earthquake,12.51,8.203,0.091,35,reviewed,us,us
+2025-08-17T00:24:10.821Z,4.229,62.6737,10,4.9,mb,62,88,10.76,0.99,us,us6000r1nj,2025-08-17T00:44:34.040Z,"Carlsberg Ridge",earthquake,11.68,1.9,0.073,60,reviewed,us,us
+2025-08-16T22:51:28.777Z,21.1108,119.9414,10,5.2,mb,61,70,2,1,us,us6000r1n5,2025-08-16T23:07:49.040Z,"129 km SW of Hengchun, Taiwan",earthquake,5.62,1.858,0.066,76,reviewed,us,us
+2025-08-16T21:13:14.242Z,32.0204,131.7755,26.743,5.6,mww,131,20,1.237,1.04,us,us6000r1mt,2025-08-18T16:25:34.040Z,"28 km ESE of Takanabe, Japan",earthquake,4.79,3.473,0.058,29,reviewed,us,us
+2025-08-16T20:35:44.467Z,13.7624,120.7191,163.929,4.9,mb,67,65,8.189,0.97,us,us6000r1ms,2025-08-16T21:09:11.355Z,"9 km S of Hukay, Philippines",earthquake,10.26,7.101,0.04,194,reviewed,us,us
+2025-08-16T17:35:07.746Z,37.1119,71.3427,108.298,4.7,mb,147,75,1.503,0.87,us,us6000r1m2,2025-08-16T18:08:45.111Z,"45 km SSW of Khorugh, Tajikistan",earthquake,6.3,5.475,0.044,162,reviewed,us,us
+2025-08-16T08:46:24.146Z,40.0364,113.4664,10,4.5,mb,42,123,2.077,0.35,us,us6000r1kp,2025-08-16T09:26:29.040Z,"16 km ESE of Datong, China",earthquake,8.47,1.926,0.087,39,reviewed,us,us
+2025-08-15T23:28:06.746Z,27.3133,128.3046,46.462,4.4,mb,27,83,0.476,0.39,us,us6000r1iy,2025-08-16T02:58:30.142Z,"26 km W of China, Japan",earthquake,7.63,3.501,0.134,16,reviewed,us,us
+2025-08-15T20:03:17.914Z,36.8392,134.7732,389.021,4.1,mb,62,47,2.355,0.53,us,us6000r1i2,2025-08-16T16:12:55.040Z,"138 km NNW of Kameshima, Japan",earthquake,8.61,8.307,0.075,54,reviewed,us,us
+2025-08-14T08:34:03.918Z,9.0125,123.9512,541.718,4.2,mb,55,72,4.514,0.49,us,us6000r0mc,2025-08-14T08:58:29.040Z,"37 km ESE of Lazi, Philippines",earthquake,11.37,8.722,0.079,44,reviewed,us,us
+2025-08-13T09:52:29.605Z,31.9638,131.9294,38.654,4.4,mb,43,98,1.337,1.09,us,us6000r0b6,2025-08-13T11:47:09.040Z,"44 km ESE of Takanabe, Japan",earthquake,7.52,8.796,0.107,25,reviewed,us,us
+2025-08-12T08:36:43.558Z,31.243,130.291,171.038,4.5,mb,101,113,0.299,0.7,us,us6000r02s,2025-08-13T06:39:21.040Z,"3 km SW of Makurazaki, Japan",earthquake,7.43,6.557,0.049,122,reviewed,us,us
+2025-08-12T05:08:29.892Z,5.617,126.1492,124.58,5.3,mww,178,26,1.103,1.07,us,us6000r00x,2025-09-01T10:12:32.531Z,"65 km ESE of Caburan, Philippines",earthquake,7.95,6.054,0.061,26,reviewed,us,us
+2025-08-11T02:55:37.584Z,18.0607,121.7024,100.722,4.7,mb,41,93,4.768,1.33,us,us6000qzqs,2025-08-11T03:11:08.040Z,"2 km NW of Palagao Norte, Philippines",earthquake,11.38,7.769,0.089,38,reviewed,us,us
+2025-08-10T06:03:35.971Z,23.7445,121.5793,20.846,4.8,mwr,46,73,0.427,0.87,us,us6000qzkq,2025-08-10T09:02:42.565Z,"25 km S of Hualien City, Taiwan",earthquake,3.77,5.032,0.057,30,reviewed,us,us
+2025-08-09T21:18:01.253Z,5.3951,125.234,59.724,4.4,mb,47,100,0.702,0.93,us,us6000qziv,2025-08-10T01:29:07.040Z,"23 km SW of Balangonan, Philippines",earthquake,4.3,6.7,0.103,30,reviewed,us,us
+2025-08-09T12:30:13.091Z,22.8707,94.5029,98.102,4.6,mb,75,58,4.791,0.64,us,us6000qzgu,2025-08-09T12:47:00.040Z,"84 km E of Falam, Burma (Myanmar)",earthquake,9.99,7.233,0.071,59,reviewed,us,us
+2025-08-09T11:33:05.158Z,6.2043,126.6208,95.212,5.1,mww,64,92,1.345,0.64,us,us6000qzgj,2025-08-09T16:44:49.300Z,"52 km ESE of Pondaguitan, Philippines",earthquake,6.83,6.648,0.071,19,reviewed,us,us
+2025-08-08T05:31:34.552Z,29.8695,138.8231,418.628,4.1,mb,45,81,3.344,0.56,us,us6000qz1n,2025-08-08T05:54:53.040Z,"Izu Islands, Japan region",earthquake,12.28,8.562,0.061,74,reviewed,us,us
+2025-08-08T03:58:48.044Z,40.6596,72.1251,10,4.4,mb,30,69,0.522,1.23,us,us6000qz1a,2025-08-08T04:38:09.040Z,"9 km WNW of Asaka, Uzbekistan",earthquake,1.72,1.937,0.179,9,reviewed,us,us
+2025-08-08T02:02:29.818Z,27.0771,140.252,445.376,4.3,mb,36,98,1.723,0.7,us,us6000qz0c,2025-08-08T02:27:00.040Z,"Bonin Islands, Japan region",earthquake,14.4,8.744,0.055,93,reviewed,us,us
+2025-08-07T20:14:55.005Z,31.5824,66.9057,10,4.4,mb,47,163,3.472,0.69,us,us6000qyyw,2025-08-31T13:26:16.040Z,"58 km S of Qalāt, Afghanistan",earthquake,11.49,1.955,0.096,31,reviewed,us,us
+2025-08-07T19:09:43.803Z,38.1001,72.8868,138.904,4.2,mb,47,109,0.381,0.43,us,us6000qyyj,2025-08-31T13:15:19.040Z,"94 km W of Murghob, Tajikistan",earthquake,6.38,4.85,0.092,33,reviewed,us,us
+2025-08-07T14:31:00.278Z,20.2084,96.2045,14.384,4.4,mb,36,152,1.561,0.98,us,us6000qyul,2025-08-07T15:16:02.040Z,"25 km SSE of Yamethin, Burma (Myanmar)",earthquake,7.41,5.55,0.11,24,reviewed,us,us
+2025-08-07T07:45:04.603Z,24.634,122.9969,108.521,5.9,mb,127,23,0.167,0.91,us,us6000qyt7,2025-09-01T12:14:12.040Z,"18 km N of Yonakuni, Japan",earthquake,5.23,3.894,0.027,513,reviewed,us,us
+2025-08-07T03:47:04.005Z,4.3175,126.7367,49.884,4.6,mb,24,114,1.32,0.44,us,us6000qyse,2025-08-07T04:58:25.040Z,"185 km SE of Sarangani, Philippines",earthquake,7.83,9.15,0.141,15,reviewed,us,us
+2025-08-06T23:47:47.705Z,33.1607,131.1535,10,4.9,mb,38,100,1.75,1.04,us,us6000qyrg,2025-08-07T00:14:51.125Z,"12 km S of Tsukawaki, Japan",earthquake,3.6,1.873,0.058,93,reviewed,us,us
+2025-08-06T23:28:28.384Z,36.5126,70.8393,187.454,4.3,mb,39,90,2.224,1.22,us,us6000qyr8,2025-08-07T00:56:59.040Z,"39 km S of Jurm, Afghanistan",earthquake,8.5,8.511,0.137,15,reviewed,us,us
+2025-08-06T18:38:36.053Z,29.7003,138.4539,486.873,4.2,mb,47,139,3.597,0.59,us,us6000qypv,2025-09-01T14:49:20.040Z,"Izu Islands, Japan region",earthquake,11.83,7.141,0.095,31,reviewed,us,us
+2025-08-06T06:49:22.268Z,36.6186,71.4303,112.7,4.3,mb,35,138,1.888,0.93,us,us6000qyh6,2025-09-01T12:03:29.040Z,"11 km SW of Ashkāsham, Afghanistan",earthquake,7.3,6.338,0.103,27,reviewed,us,us
+2025-08-06T01:46:03.508Z,25.2576,126.5237,35,4.2,mb,25,102,2.224,1.27,us,us7000qrwn,2025-08-31T05:12:14.040Z,"132 km ENE of Miyakojima, Japan",earthquake,7.71,1.959,0.146,13,reviewed,us,us
+2025-08-06T00:56:40.421Z,27.9667,128.1549,10,5,mww,67,65,1.131,0.66,us,us6000qyfq,2025-09-01T13:01:40.040Z,"75 km WNW of Amagi, Japan",earthquake,6.55,1.815,0.063,24,reviewed,us,us
+2025-08-05T23:13:48.769Z,40.3645,52.7567,10,4.1,mb,18,142,4.824,0.63,us,us7000qrpu,2025-08-29T04:03:55.040Z,"41 km NNW of Türkmenbaşy, Turkmenistan",earthquake,7.76,1.982,0.198,7,reviewed,us,us
+2025-08-05T17:53:46.558Z,33.0415,131.5761,80,4.4,mb,45,100,1.8,0.68,us,us6000qydi,2025-08-28T19:34:56.815Z,"18 km ENE of Takedamachi, Japan",earthquake,6.28,1.968,0.107,25,reviewed,us,us
+2025-08-05T13:44:10.515Z,41.3722,72.6455,14.793,5.1,mb,231,25,0.25,0.7,us,us6000qy97,2025-08-28T16:11:26.610Z,"34 km N of Massy, Kyrgyzstan",earthquake,3.34,2.942,0.034,281,reviewed,us,us
+2025-08-05T05:06:48.475Z,28.0333,58.9875,92.152,5.6,mww,144,34,3.959,0.81,us,us6000qy6g,2025-08-25T13:13:34.527Z,"133 km SSE of Bam, Iran",earthquake,8.88,4.745,0.093,11,reviewed,us,us
+2025-08-04T23:39:17.830Z,27.8464,128.013,10,4.6,mb,46,123,1.033,0.51,us,us6000qy4f,2025-08-29T05:00:19.040Z,"78 km NW of China, Japan",earthquake,7.71,1.912,0.095,33,reviewed,us,us
+2025-08-04T22:44:44.528Z,27.9136,127.8973,10,4.3,mb,23,88,1.124,0.65,us,us7000qre0,2025-08-28T02:25:23.040Z,"92 km NW of China, Japan",earthquake,7.02,1.9,0.147,13,reviewed,us,us
+2025-08-04T21:38:27.767Z,13.9711,92.3388,10,4.5,mb,18,163,6.591,0.5,us,us7000qrdu,2025-08-28T00:41:48.040Z,"254 km N of Bamboo Flat, India",earthquake,9.58,1.77,0.181,9,reviewed,us,us
+2025-08-04T21:09:46.438Z,36.603,54.8547,10,4.1,mb,40,111,7.864,0.75,us,us7000qrdp,2025-08-27T22:56:06.040Z,"23 km NNW of Shahrud, Iran",earthquake,9.85,1.969,0.123,18,reviewed,us,us
+2025-08-04T01:33:28.722Z,39.9357,113.5049,10,4.3,mb,47,71,2.051,0.55,us,us7000qrb4,2025-08-31T13:00:49.040Z,"25 km SE of Datong, China",earthquake,8.3,1.851,0.087,37,reviewed,us,us
+2025-08-03T21:12:44.297Z,20.8614,96.0989,10,4.5,mb,60,72,2.332,0.37,us,us6000qxyb,2025-08-26T20:28:40.040Z,"25 km E of Meiktila, Burma (Myanmar)",earthquake,7.65,1.672,0.08,46,reviewed,us,us
+2025-08-03T07:57:54.859Z,4.1014,126.4683,59.115,4.3,mb,42,91,1.169,0.77,us,us7000qr2h,2025-08-28T06:15:12.040Z,"182 km SE of Sarangani, Philippines",earthquake,5.73,7.957,0.089,36,reviewed,us,us
+2025-08-03T05:23:10.959Z,25.8739,128.9672,10,4.6,mb,47,68,1.143,0.88,us,us6000qxsz,2025-08-27T10:44:29.040Z,"117 km SE of Taira, Japan",earthquake,4.79,1.899,0.091,36,reviewed,us,us
+2025-08-03T03:47:01.476Z,29.7915,92.3503,10,4.5,mb,29,84,1.067,0.95,us,us6000qxsk,2025-08-28T00:36:41.040Z,"121 km E of Lhasa, China",earthquake,8.34,1.877,0.08,46,reviewed,us,us
+2025-08-02T22:16:02.869Z,37.8407,69.8121,10,4.1,mb,26,214,0.964,0.63,us,us6000qxr9,2025-08-26T04:48:53.040Z,"8 km SSE of Kŭlob, Tajikistan",earthquake,5.33,1.829,0.184,8,reviewed,us,us
+2025-08-02T19:10:28.554Z,33.2677,73.2789,10,4.9,mb,76,82,3.664,1.04,us,us6000qxqh,2025-08-26T00:18:48.419Z,"2 km WNW of Gujar Khan, Pakistan",earthquake,9.18,1.869,0.049,132,reviewed,us,us
+2025-08-02T15:57:52.079Z,40.4567,77.3601,10,4.4,mb,52,132,1.315,0.94,us,us6000qxnk,2025-08-27T17:45:24.040Z,"153 km ESE of At-Bashi, Kyrgyzstan",earthquake,4.83,1.872,0.103,27,reviewed,us,us
+2025-08-02T07:31:40.738Z,9.1689,126.7853,9.868,4.7,mb,21,101,2.403,0.88,us,us7000qqsv,2025-08-28T07:08:51.040Z,"60 km ENE of Bacolod, Philippines",earthquake,10.75,4.713,0.147,14,reviewed,us,us
+2025-08-02T07:27:21.040Z,9.054,126.3965,88.907,4.2,mb,20,133,2.131,0.64,us,us7000qqsu,2025-08-28T06:58:41.040Z,"16 km ENE of La Paz, Philippines",earthquake,15.54,9.04,0.146,13,reviewed,us,us
+2025-08-02T06:27:36.134Z,39.2824,71.8998,10,4.1,mb,16,113,0.21,0.97,us,us6000qxlc,2025-08-28T06:29:03.040Z,"32 km E of Karakenja, Tajikistan",earthquake,3.73,1.918,0.158,11,reviewed,us,us
